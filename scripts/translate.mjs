@@ -38,9 +38,9 @@ const TARGET_LOCALES = LOCALES.filter((l) => l !== SOURCE_LOCALE);
 
 const LANGUAGE_NAMES = { en: 'English', ja: 'Japanese' };
 
-// Load .env before resolving the model; override with TRANSLATION_MODEL.
+// Follow Google's latest Flash release. Set TRANSLATION_MODEL to pin a version.
 await loadDotEnv();
-const MODEL = process.env.TRANSLATION_MODEL || 'gemini-3.8-flash';
+const MODEL = process.env.TRANSLATION_MODEL || 'gemini-flash-latest';
 
 const AUTO_SUFFIX = '.auto.md';
 
